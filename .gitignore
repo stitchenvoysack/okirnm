@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.env
+drawing-api-token.txt
+*.sqlite3
+*.sqlite3-*
+/data/
+/trade-data/
+/trade-tls/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.DS_Store
